@@ -45,28 +45,28 @@
     "./plugins/example": "./src/plugins/example.ts"
   },
   "dependencies": {
-    "@ai-sdk/amazon-bedrock": "^4.0.64",
-    "@ai-sdk/anthropic": "^3.0.47",
-    "@ai-sdk/azure": "^3.0.34",
-    "@ai-sdk/cerebras": "^2.0.34",
-    "@ai-sdk/cohere": "^3.0.21",
-    "@ai-sdk/deepinfra": "^2.0.34",
-    "@ai-sdk/google": "^3.0.31",
-    "@ai-sdk/google-vertex": "^4.0.63",
-    "@ai-sdk/groq": "^3.0.24",
-    "@ai-sdk/mistral": "^3.0.20",
-    "@ai-sdk/openai": "^3.0.33",
-    "@ai-sdk/openai-compatible": "^2.0.30",
-    "@ai-sdk/perplexity": "^3.0.19",
-    "@ai-sdk/togetherai": "^2.0.33",
-    "@ai-sdk/xai": "^3.0.59",
-    "@openrouter/ai-sdk-provider": "^2.2.3",
-    "ai": "^6.0.99",
+    "@ai-sdk/amazon-bedrock": "^4.0.229",
+    "@ai-sdk/anthropic": "^3.0.150",
+    "@ai-sdk/azure": "^3.0.162",
+    "@ai-sdk/cerebras": "^2.0.102",
+    "@ai-sdk/cohere": "^3.0.83",
+    "@ai-sdk/deepinfra": "^2.0.100",
+    "@ai-sdk/google": "^3.0.156",
+    "@ai-sdk/google-vertex": "^4.0.249",
+    "@ai-sdk/groq": "^3.0.86",
+    "@ai-sdk/mistral": "^3.0.86",
+    "@ai-sdk/openai": "^3.0.150",
+    "@ai-sdk/openai-compatible": "^2.0.96",
+    "@ai-sdk/perplexity": "^3.1.15",
+    "@ai-sdk/togetherai": "^2.0.103",
+    "@ai-sdk/xai": "^3.0.156",
+    "@openrouter/ai-sdk-provider": "^2.10.0",
+    "ai": "^6.0.352",
     "defu": "^6.1.4",
-    "google-auth-library": "^9.11.0",
-    "zod": "^4.1.12"
+    "google-auth-library": "^10.9.1",
+    "zod": "^4.6.6"
   },
   "devDependencies": {
-    "@types/bun": "latest"
+    "@types/bun": "^1.5.0"
   }
 }
